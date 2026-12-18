@@ -58,3 +58,5 @@ summary{padding-bottom:12px}
 }
 @media(max-height:515px){nav{top:25%;gap:0;font-size:18px}h1{width:175px}footer{bottom:0}}
 
+
+p a{text-decoration:underline;text-underline-offset:.2em}
