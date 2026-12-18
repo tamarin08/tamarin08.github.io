@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141318">
+<title>Tamarin08.</title>
+<meta name="description" content="Tamarin08. Brightstep, Foul Imp, Onion Type, RISE.EXE, and a little about me.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/eclipse.svg">
+</head>
+<body>
+<img class="frame" src="assets/poolside.webp" fetchpriority="high" alt="Windows glowing through the palms, orange lamps and violet reflections across a swimming pool at night.">
+<main>
+<h1><a href="#home"><span>Tamarin08.</span></a></h1>
+<nav aria-label="Main">
+  <a href="#github">GitHub</a>
+  <a href="#bio">Bio</a>
+  <a href="#music">Music</a>
+  <a href="#games">Games</a>
+</nav>
+<footer><a href="#photo" aria-label="Photograph and public domain dedication"><img src="assets/eclipse.svg" alt=""> IMG_3932</a></footer>
+<section id="github" tabindex="-1">
+  <a class="back" href="#home">‹ Back</a>
+  <h2>GitHub</h2>
+  <article>
+    <h3><a href="https://tamarin08.github.io/Brightstep/">Brightstep ↗</a></h3>
+    <p>Study offline. Keep your notes with the lesson and pick up where you left off.</p>
+    <a class="source" href="https://github.com/tamarin08/Brightstep">Source</a>
+  </article>
+  <article>
+    <h3><a href="https://tamarin08.github.io/foul-imp/">Foul Imp ↗</a></h3>
+    <p>A talking desktop pet. Lives in a haunted TV. Keeps a calendar.</p>
+    <a class="source" href="https://github.com/tamarin08/foul-imp">Source</a>
+  </article>
+  <article>
+    <h3><a href="https://tamarin08.github.io/onion-type/">Onion Type ↗</a></h3>
+    <p>Write over the last draft. You can still see it underneath.</p>
+    <a class="source" href="https://github.com/tamarin08/onion-type">Source</a>
+  </article>
+  <article>
+    <h3><a href="https://github.com/tamarin08/rise-exe">RISE.EXE ↗</a></h3>
+    <p>I wanted an alarm I could feel through my headphones. Windows only.</p>
+    <a class="source" href="https://github.com/tamarin08/rise-exe/releases">Releases</a>
+  </article>
+  <a class="profile" href="https://github.com/tamarin08">@tamarin08 ↗</a>
+</section>
+<section id="bio" tabindex="-1">
+  <a class="back" href="#home">‹ Back</a>
+  <h2>Bio</h2>
+  <p>I’m a pre-law student. What’s my major? Business.</p>
+  <p>I play with words. I was going to say I write, which I do, but I can spend half an hour deliberating whether a character would say “I guess” or “I suppose.”</p>
+  <p>Well, which would he say?</p>
+  <p>Depends. Who’s he talking to?</p>
+  <p>I draw, make 3D models, go down philosophy rabbit holes and win at retro fighting games.</p>
+</section>
+<section id="music" tabindex="-1">
+  <a class="back" href="#home">‹ Back</a>
+  <h2>Music</h2>
+  <p>“I listen to everything.”</p>
+  <p>Which tells you just about as much as “food.” If you asked me what I ate yesterday and I told you food, you’d probably ask me again.</p>
+  <p>Rap.</p>
+  <p>“What kind of rap?”</p>
+  <p>…Everything.</p>
+  <p>’90s Memphis, New York, the West Coast. Jazz rap, conscious rap, pop rap, SoundCloud, pluggNB, rage. Opium, slayr, I could go on.</p>
+  <p>My favorite group is The Pharcyde. Favorite artist, The Notorious B.I.G. You’d be surprised how seldom I hear that answer anymore.</p>
+  <p>I also listen to jazz, jungle and breakcore.</p>
+  <details><summary>Everything?</summary><p>Practically. I’m less familiar with pre-’90s rap. Experimental rap’s hit or miss. Technical rap is mostly noise to me. Yes, I did just say I listen to breakcore.</p></details>
+</section>
+<section id="games" tabindex="-1">
+  <a class="back" href="#home">‹ Back</a>
+  <h2>Games</h2>
+  <p>I win at retro fighting games.</p>
+  
+  <ul>
+   <li>Marvel vs. Capcom 2</li><li>Street Fighter III: 3rd Strike</li><li>Yo-kai Watch (the series)</li><li>Ace Attorney</li><li>Team Fortress 2</li><li>Spore</li><li>Guilty Gear Strive</li>
+  </ul>
+</section>
+<section id="photo" tabindex="-1">
+  <a class="back" href="#home">‹ Back</a>
+  <h2>IMG_3932</h2>
+  <p>I dedicate my photography on this site to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0 1.0</a> unless otherwise noted.</p>
+  <a class="profile" href="assets/poolside.webp">View the photograph ↗</a>
+</section>
+</main>
+<script>
+function change(){
+  const current = document.querySelector('section:target')
+  document.querySelectorAll('nav a,footer a').forEach(a=>{
+    if (current && a.hash===location.hash) a.setAttribute('aria-current','page')
+    else a.removeAttribute('aria-current')
+  })
+  if(current) {
+    current.scrollTop=0
+    current.focus({preventScroll:true})
+  } else if (location.hash) document.querySelector('nav a').focus({preventScroll:true})
+}
+addEventListener('hashchange',change)
+addEventListener('keydown',e=>{
+  if(e.key==='Escape' && document.querySelector('section:target')) location.hash='home'
+})
+change()
+</script>
+</body>
+</html>
+
